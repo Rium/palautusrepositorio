@@ -1,0 +1,2 @@
+Käytännössä agentti teki homman hyvin, muutamalla jännyydellä. Olisin itse siirtänyt varasto_hae_tuote metodin kokonaan setuppiin, nyt siitä on edelleen kopiot testeissä joissa on useampi tuote. Agentti ei muuttanut testien toiminnallisuutta enkä joutunut ohjeistamaan sitä enempää. Alla ohjeet jotka annoin:
+"move any shared initialisations in the tests to the method setUp without changing any functionality in the tests themselves"
