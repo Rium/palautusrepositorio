@@ -9,5 +9,3 @@
 
     Kumpi työnjako, A vai B, tuntui paremmalta, ja miksi?
     A. B:ssä olo oli enemmän managerilla, mutta taitaa olla nykypäivää tuo.
-
-Muutos tageja varten
