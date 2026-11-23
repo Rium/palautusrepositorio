@@ -14,6 +14,13 @@ class Ostoskori:
         return self._hinta
 
     def lisaa_tuote(self, lisattava: Tuote):
+        for ostos in self._ostokset:
+            if ostos.tuote is lisattava:
+                ostos.muuta_lukumaaraa(1)
+                self._tavaroita += 1
+                self._hinta += lisattava.hinta()
+                return
+
         ostos = Ostos(lisattava)
         self._tavaroita += ostos.lukumaara()
         self._hinta += ostos.hinta()
